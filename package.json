@@ -1,0 +1,20 @@
+{
+  "name": "starmagic-healing",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Star Magic Healing homepage recreation — Astro + Tailwind CSS",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.9.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
