@@ -30,12 +30,12 @@ import { social, nav } from '../data/content.mjs';
       <!-- Desktop navigation -->
       <nav class="hidden md:flex items-center gap-8 text-xs md:text-sm font-nav uppercase tracking-widest text-black">
         {nav.map((item) => (
-          <div class="relative group">
-            <a href={item.href} class="flex items-center gap-1 px-2 py-1.5 rounded hover:bg-black/5 hover:text-gold transition-colors font-nav">
+          <div class="relative">
+            <a href={item.href} class="peer flex items-center gap-1 px-2 py-1.5 rounded hover:bg-black/5 hover:text-gold transition-colors font-nav">
               {item.label}
               <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 opacity-50"><polyline points="6 9 12 15 18 9"/></svg>
             </a>
-            <ul class="absolute left-0 mt-1.5 w-56 rounded bg-cream border border-black/10 py-2 text-left shadow-lg hidden group-hover:block group-focus-within:block z-20">
+            <ul class="absolute left-0 mt-1.5 w-56 rounded bg-cream border border-black/10 py-2 text-left shadow-lg hidden peer-hover:block peer-focus-within:block z-20">
               {item.sub.map((sub) => (
                 <li class="">
                   <a href="#" class="block px-4 py-1.5 text-xs font-nav uppercase tracking-widest text-black hover:bg-gold hover:text-white transition-colors whitespace-nowrap">{sub}</a>
