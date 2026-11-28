@@ -16,10 +16,10 @@ import { exploreGrid, supportLinks, social } from '../data/content.mjs';
           Transformational healing for body, mind and soul. Combining ancient wisdom, consciousness work and community to awaken your highest potential.
         </p>
         <div class="mt-6 flex gap-3">
-          {social.facebook}
-          {social.instagram}
-          {social.youtube}
-          {social.spotify}
+          <span set:html={social.facebook} />
+          <span set:html={social.instagram} />
+          <span set:html={social.youtube} />
+          <span set:html={social.spotify} />
         </div>
       </div>
 

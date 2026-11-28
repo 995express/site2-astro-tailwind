@@ -6,15 +6,15 @@ import { social, nav } from '../data/content.mjs';
 <!-- Top bar: desktop only -->
 <div class="hidden md:flex items-center justify-between px-6 py-1.5 bg-cream text-black">
   <div class="flex items-center gap-3 text-sm font-nav tracking-wide">
-    {social.facebook}
-    {social.instagram}
-    {social.youtube}
-    {social.spotify}
+    <span set:html={social.facebook} />
+    <span set:html={social.instagram} />
+    <span set:html={social.youtube} />
+    <span set:html={social.spotify} />
   </div>
   <div class="flex items-center gap-4 text-sm font-nav tracking-wide">
-    <button class="flex items-center gap-1 hover:text-gold transition-colors" aria-label="Search">{social.youtube}</button>
+    <button class="flex items-center gap-1 hover:text-gold transition-colors" aria-label="Search"><span set:html={social.youtube} /></button>
     <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
-    <a href="mailto:hello@example.com" class="flex items-center gap-1 hover:text-gold transition-colors" aria-label="Email">{social.spotify}</a>
+    <a href="mailto:hello@example.com" class="flex items-center gap-1 hover:text-gold transition-colors" aria-label="Email"><span set:html={social.spotify} /></a>
   </div>
 </div>
 
@@ -89,10 +89,10 @@ import { social, nav } from '../data/content.mjs';
             <a href="#sign-in" class="w-full py-2.5 rounded border border-gold text-gold font-nav text-xs uppercase tracking-widest text-center hover:bg-gold hover:text-white transition-colors">Sign In</a>
             <a href="#sign-up" class="w-full py-2.5 rounded bg-gold text-black font-nav text-xs uppercase tracking-widest text-center hover:bg-gold-dark transition-colors">Sign Up</a>
             <div class="flex items-center justify-center gap-2 text-xs text-gray-600 font-nav">
-              {social.facebook}
-              {social.instagram}
-              {social.youtube}
-              {social.spotify}
+              <span set:html={social.facebook} />
+              <span set:html={social.instagram} />
+              <span set:html={social.youtube} />
+              <span set:html={social.spotify} />
             </div>
           </div>
         </nav>
