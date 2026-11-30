@@ -2,6 +2,8 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { images } from '../data/images.mjs';
+
+const heroBg = `url(${images.banner})`;
 ---
 
 <!doctype html>
@@ -32,7 +34,7 @@ import { images } from '../data/images.mjs';
     <Header />
 
     <!-- ===== HERO ===== -->
-    <section class="relative w-full h-[520px] md:h-[620px] bg-cover bg-center" style="background-image: url({images.banner});">
+    <section class="relative w-full h-[520px] md:h-[620px] bg-cover bg-center" style={{ backgroundImage: heroBg }}>
       <div class="absolute inset-0 bg-black/25"></div>
       <div class="relative mx-auto max-w-7xl px-4 h-full flex flex-col justify-center pt-16 md:pt-20 pb-12 md:pb-16">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/50 bg-gold/10 text-gold font-nav text-xs uppercase tracking-widest md:text-sm">
